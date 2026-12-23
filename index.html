@@ -1,137 +1,366 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Pareshkumar Sharma | Portfolio</title>
-    <meta name="description" content="Modern portfolio website for Pareshkumar Sharma featuring projects, about, and contact information." />
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <header class="site-header">
-      <div class="container nav-bar">
-        <a class="brand" href="index.html">Paresh<span>Sharma</span></a>
-        <button class="nav-toggle" type="button" aria-label="Toggle navigation">
-          ☰
-        </button>
-        <nav class="site-nav">
-          <a class="active" href="index.html">Home</a>
-          <a href="about.html">About</a>
-          <a href="projects.html">Projects</a>
-          <a href="contact.html">Contact</a>
-        </nav>
-      </div>
-    </header>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pareshkumar Sharma | Software Engineer &amp; Technical Lead</title>
+  <meta name="description" content="Pareshkumar Sharma: software engineer and technical lead with 6+ years across .NET, Python/Django, databases and Google Cloud. Builder of PujaSetu and the A Believer game." />
+  <meta name="author" content="Pareshkumar Sharma" />
+  <meta property="og:title" content="Pareshkumar Sharma | Software Engineer &amp; Technical Lead" />
+  <meta property="og:description" content="6+ years across desktop, web, mobile and cloud. .NET, Python/Django, SQL, Terraform on Google Cloud." />
+  <meta property="og:image" content="https://paresh-developer.github.io/assets/paresh.jpg" />
+  <meta property="og:url" content="https://paresh-developer.github.io/" />
+  <meta property="og:type" content="profile" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%23c2410c'/><text x='32' y='44' font-family='Georgia,serif' font-size='34' font-weight='700' text-anchor='middle' fill='white'>PS</text></svg>" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
 
-    <main>
-      <section class="hero">
-        <div class="container hero-grid">
-          <div>
-            <p class="eyebrow">Building thoughtful digital experiences</p>
-            <h1>Hi, I’m Pareshkumar — a developer creating modern, user-first web experiences.</h1>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="#top" aria-label="Pareshkumar Sharma, home"><span class="mark">PS</span> Paresh Sharma</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="site-nav" class="site-nav">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+        <a class="btn btn-small" href="assets/Paresh_Sharma_Resume.pdf" target="_blank" rel="noopener">Résumé</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">Software Engineer · Technical Lead · Bhavnagar, India</p>
+          <h1>Pareshkumar Sharma</h1>
+          <p class="lede">
+            I build dependable software for enterprises and communities: .NET and Python systems,
+            fast SQL, and cloud infrastructure that can be rebuilt from code. I also make things that
+            bring Indian culture and spirituality to today's generation.
+          </p>
+          <div class="actions">
+            <a class="btn" href="assets/Paresh_Sharma_Resume.pdf" target="_blank" rel="noopener">Download résumé</a>
+            <a class="btn btn-ghost" href="#projects">See my work</a>
+          </div>
+          <ul class="social">
+            <li><a href="https://github.com/paresh-developer" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/pareshkumar-sharma" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="mailto:pareshkumar.sharma@outlook.com">Email</a></li>
+          </ul>
+        </div>
+        <figure class="portrait">
+          <img src="assets/paresh.jpg" alt="Portrait of Pareshkumar Sharma" width="483" height="520" />
+        </figure>
+      </div>
+
+      <div class="wrap">
+        <dl class="stats">
+          <div><dt>6+ years</dt><dd>across desktop, web, mobile and cloud</dd></div>
+          <div><dt>250+</dt><dd>features shipped on an accounting platform</dd></div>
+          <div><dt>60%</dt><dd>faster document management system after SQL tuning</dd></div>
+          <div><dt>670</dt><dd>automated tests on PujaSetu, in production</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="wrap two-col">
+        <div>
+          <p class="kicker">About</p>
+          <h2>Engineer, team lead, and a believer</h2>
+        </div>
+        <div class="prose">
+          <p>
+            I'm a software engineer with more than six years of experience across desktop, web,
+            mobile and cloud. I've led development teams, designed systems that scale, and solved
+            production problems under tight SLAs for Indian and US Fortune&nbsp;500 clients.
+            Today I'm a Program Associate&nbsp;II (Tech Lead equivalent) at IIT Gandhinagar.
+          </p>
+          <p>
+            My goal is to build something big from the knowledge of spirituality and technology,
+            something that improves how people live. That's why, alongside my day job, I build
+            <strong>PujaSetu</strong> for the Gayatri Sanatan Vedic Foundation, a game called
+            <strong>A Believer</strong> where choices are weighed by karma and dharma, and animated
+            stories from the shastras.
+          </p>
+          <ul class="facts">
+            <li><span>Languages</span> Sindhi, Gujarati, Hindi, English</li>
+            <li><span>Interests</span> Learning, meditation, travelling, reading</li>
+            <li><span>Sports</span> Football, cricket</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section alt" id="experience">
+      <div class="wrap">
+        <p class="kicker">Experience</p>
+        <h2>Where I've worked</h2>
+
+        <ol class="timeline">
+          <li>
+            <div class="when">May 2025 – Present</div>
+            <div class="what">
+              <h3>Program Associate II <span class="muted">(Tech Lead equivalent)</span></h3>
+              <p class="org">IIT Gandhinagar</p>
+              <ul>
+                <li>Lead and mentor a cross-functional team building a high-throughput big-data analysis portal.</li>
+                <li>Designed production web applications from scratch, with automated ETL pipelines and backup workflows.</li>
+                <li>Set up the team's Git repositories, branching strategy and multi-user, multi-server environments for availability and smooth deployments.</li>
+                <li>Use AI tooling (Claude, GitHub Copilot) to speed up web development, data ingestion and web-scraping engines.</li>
+                <li>Run the Python (Django), PostgreSQL and MongoDB stack and keep dev, test and production servers secure and backed up.</li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <div class="when">Jun 2022 – Nov 2024</div>
+            <div class="what">
+              <h3>Senior Software Engineer</h3>
+              <p class="org">Caliber Technologies · Hyderabad (remote)</p>
+              <ul>
+                <li>First point of contact for client production issues; root-cause analysis cut response time from hours to minutes, with 95% SLA compliance.</li>
+                <li>Led the integration of legacy SAP systems with SAP S/4HANA inside the ASP.NET Laboratory Information Management System (LIMS).</li>
+                <li>Indexing and query restructuring gave the Document Management System (DMS) a 60% performance boost.</li>
+                <li>Delivered 100+ large enterprise requirements with MSSQL, Oracle PL/SQL and ASP.NET.</li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <div class="when">Jan 2020 – Jun 2022</div>
+            <div class="what">
+              <h3>Software Engineer</h3>
+              <p class="org">RKIT Software Pvt. Ltd. · Rajkot</p>
+              <ul>
+                <li>Shipped 250+ features across a desktop app, web API and three role-based mobile apps (Owner, Salesman, Consumer) for accounting software, raising user engagement by 30%.</li>
+                <li>Built multi-threaded, synchronised solutions for concurrent processing and real-time data integrity.</li>
+                <li>Resolved 1,000+ critical bugs and delivered 150+ secure RESTful APIs.</li>
+                <li>Exported Go code as .NET DLLs to give desktop apps a WhatsApp API, and explored moving .NET Framework apps to .NET Core on Google Cloud.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="wrap">
+        <p class="kicker">Projects</p>
+        <h2>Things I've built</h2>
+
+        <article class="feature">
+          <div class="feature-body">
+            <p class="tag">Live in production · side project</p>
+            <h3>PujaSetu: Gayatri Sanatan Vedic Foundation</h3>
             <p>
-              I turn ideas into polished websites and interfaces with a balance of visual clarity, performance, and personality.
+              A puja booking platform in Gujarati, Hindi and English that connects families (Yajamans)
+              with Brahmans: muhurat reminders, invitation cards with QR codes, feedback, festival
+              calendars and more.
             </p>
-            <div class="hero-actions">
-              <a class="btn btn-primary" href="projects.html">View Projects</a>
-              <a class="btn btn-secondary" href="contact.html">Let’s Talk</a>
-            </div>
-            <ul class="hero-highlights">
-              <li>Responsive, high-performing websites</li>
-              <li>Polished UI systems and content structure</li>
-              <li>Focus on storytelling and conversion</li>
+            <ul class="points">
+              <li>ASP.NET Core 10, EF Core, SQL Server 2025, server-side image rendering with SkiaSharp.</li>
+              <li>670 automated xUnit tests; backup-first releases.</li>
+              <li>Runs on a Google Cloud Ubuntu VM behind a Cloudflare Tunnel, with no open ports.</li>
+              <li>Terraform rebuilds the whole stack from scratch, as a VM or as Docker containers (Cloud Build, Artifact Registry), with Secret Manager, least-privilege service accounts and health checks.</li>
+              <li>Built with an AI coding agent (Claude Code) for code, tests, Terraform and deployment scripts.</li>
             </ul>
+            <p class="stack">.NET 10 · SQL Server · GCP · Terraform · Docker · Cloudflare</p>
+            <div class="links">
+              <a class="btn btn-small" href="https://www.gayatrisanatanvedicfoundation.org/" target="_blank" rel="noopener">Visit the site</a>
+            </div>
           </div>
-          <div class="card glass">
-            <div class="panel-badge">Available for freelance work</div>
-            <h3>What I bring</h3>
-            <ul class="feature-list">
-              <li>Clean, modern frontend development</li>
-              <li>Thoughtful user experience design</li>
-              <li>Fast turnarounds and strong collaboration</li>
+        </article>
+
+        <article class="feature">
+          <div class="feature-body">
+            <p class="tag">Open source · in development</p>
+            <h3>A Believer: a karma and dharma game</h3>
+            <p>
+              A small open-world browser game set in Ratnapur, a modern Indian town, where every choice
+              is weighed by karma and dharma instead of combat. The player builds a connection with God
+              and the ancient rules, and life gets easier and calmer. Dialogue in English, Hindi and
+              Gujarati, with temples, sadhus and lively city streets.
+            </p>
+            <ul class="points">
+              <li>Babylon.js with Havok physics, written in TypeScript, playable on desktop and phone.</li>
+              <li>Indian characters, rigs and animations made entirely with Blender scripts.</li>
+              <li>Runs fully offline, with local AI voices for every character.</li>
+              <li>Grew out of my MCA project, first built in Unity and C#.</li>
             </ul>
-          </div>
-        </div>
-      </section>
-
-      <section class="section">
-        <div class="container">
-          <div class="section-heading">
-            <p class="eyebrow">About the work</p>
-            <h2>Crafted with care for clarity and impact</h2>
-          </div>
-          <div class="split-grid">
-            <div class="card">
-              <h3>My approach</h3>
-              <p>
-                Every project starts with the user journey and a clear story. I design interfaces that feel intuitive while staying visually strong and grounded in purpose.
-              </p>
-            </div>
-            <div class="stats-grid">
-              <article class="card stat-card">
-                <h3>3+</h3>
-                <p>Years focused on modern web experiences</p>
-              </article>
-              <article class="card stat-card">
-                <h3>100%</h3>
-                <p>Attention to detail from layout to launch</p>
-              </article>
-              <article class="card stat-card">
-                <h3>24/7</h3>
-                <p>Driven by curiosity and meaningful feedback</p>
-              </article>
+            <p class="stack">TypeScript · Babylon.js · Havok · Blender · Python</p>
+            <div class="links">
+              <a class="btn btn-small" href="https://game.gayatrisanatanvedicfoundation.org/" target="_blank" rel="noopener">Play it</a>
+              <a class="btn btn-small btn-ghost" href="https://github.com/paresh-developer/ABelieverGame_V2" target="_blank" rel="noopener">Source on GitHub</a>
             </div>
           </div>
-        </div>
-      </section>
+        </article>
 
-      <section class="section">
-        <div class="container">
-          <div class="section-heading">
-            <p class="eyebrow">Featured projects</p>
-            <h2>Recent builds with a refined feel</h2>
-          </div>
-          <div class="card-grid">
-            <article class="card project-card">
-              <div class="project-topline">UI Design • Frontend</div>
-              <h3>Studio North</h3>
-              <p>A premium landing experience that combines strong visuals with calm, coherent structure.</p>
-            </article>
-            <article class="card project-card">
-              <div class="project-topline">Product • Web App</div>
-              <h3>Pulse Analytics</h3>
-              <p>An analytics dashboard designed to make performance data digestible and meaningful.</p>
-            </article>
-            <article class="card project-card">
-              <div class="project-topline">Brand • Launch Site</div>
-              <h3>Nova Commerce</h3>
-              <p>A conversion-focused storefront experience that balances storytelling and sales.</p>
-            </article>
-          </div>
+        <div class="cards">
+          <article class="card">
+            <p class="tag">IIT Gandhinagar</p>
+            <h3>Big-data analytics portal</h3>
+            <p>Led the technical team on development and AI operations for a large data-analysis portal, with automated ingestion and scraping.</p>
+            <p class="stack">Python · Django · PostgreSQL · MongoDB</p>
+          </article>
+          <article class="card">
+            <p class="tag">Caliber Technologies</p>
+            <h3>LIMS &amp; DMS</h3>
+            <p>Laboratory information and document management systems for pharma clients; new requirements, production issues and CI/CD.</p>
+            <p class="stack">ASP.NET · C# · MSSQL · Oracle · SAP</p>
+          </article>
+          <article class="card">
+            <p class="tag">RKIT Software</p>
+            <h3>Miracle Accounting</h3>
+            <p>Desktop-to-mobile sync through a web API for an accounting product used by owners, salesmen and consumers.</p>
+            <p class="stack">C# · .NET Core · MySQL · SQLite</p>
+          </article>
+          <article class="card">
+            <p class="tag">Creative work</p>
+            <h3>Vedic animated stories</h3>
+            <p>Interactive storybooks and short films that retell stories from the Bhagavatam and Puranas for modern bhaktas, narrated in Hindi, English and Sanskrit with offline neural voices.</p>
+            <p class="stack">JavaScript · SVG · Blender · Piper TTS</p>
+          </article>
+          <article class="card">
+            <p class="tag">1st rank, college competition</p>
+            <h3>Appointment Master</h3>
+            <p>Appointment management for service providers and their clients, as an Android app and a Django web version.</p>
+            <p class="stack">Android · Java · Kotlin · SQLite · Firebase</p>
+            <a class="card-link" href="https://github.com/paresh-developer/AppointmentMaster" target="_blank" rel="noopener">GitHub →</a>
+          </article>
+          <article class="card">
+            <p class="tag">Data science</p>
+            <h3>FIFA 19 player analysis</h3>
+            <p>Data cleaning and processing algorithms to analyse the FIFA 19 player dataset and support decisions.</p>
+            <p class="stack">Python · R · Pandas</p>
+            <a class="card-link" href="https://github.com/paresh-developer/DataScienceProject_Python" target="_blank" rel="noopener">GitHub →</a>
+          </article>
+          <article class="card">
+            <p class="tag">Desktop · Gujarati</p>
+            <h3>Brahman–Yajman &amp; Vidhi</h3>
+            <p>Gujarati-language software to keep records of Brahmans, Yajamans and the rituals they perform: the seed that later became PujaSetu.</p>
+            <p class="stack">Visual Basic</p>
+            <a class="card-link" href="https://github.com/paresh-developer/Bhrahman-Yajman-And-Vidhi-Application" target="_blank" rel="noopener">GitHub →</a>
+          </article>
+          <article class="card">
+            <p class="tag">Web</p>
+            <h3>National News Agency</h3>
+            <p>Designed the database and built a PHP site that serves news to readers and gives reporters a platform to publish.</p>
+            <p class="stack">PHP · MySQL · JavaScript</p>
+            <a class="card-link" href="https://github.com/paresh-developer/NationalNewsAgency" target="_blank" rel="noopener">GitHub →</a>
+          </article>
+          <article class="card">
+            <p class="tag">Utility</p>
+            <h3>Smart Task Scheduler</h3>
+            <p>A Windows-style task scheduler that also cleans up after itself automatically.</p>
+            <p class="stack">C# · .NET</p>
+            <a class="card-link" href="https://github.com/paresh-developer/TaskScheduler" target="_blank" rel="noopener">GitHub →</a>
+          </article>
         </div>
-      </section>
+        <p class="more"><a href="https://github.com/paresh-developer?tab=repositories" target="_blank" rel="noopener">More repositories on GitHub →</a></p>
+      </div>
+    </section>
 
-      <section class="section">
-        <div class="container cta-card">
+    <!-- SKILLS -->
+    <section class="section alt" id="skills">
+      <div class="wrap">
+        <p class="kicker">Skills</p>
+        <h2>What I work with</h2>
+        <div class="skills">
           <div>
-            <p class="eyebrow">Let’s create</p>
-            <h2>Ready to build something memorable?</h2>
+            <h3>Backend &amp; web</h3>
+            <ul class="chips"><li>C#</li><li>.NET / .NET Core</li><li>ASP.NET</li><li>Web API</li><li>Python</li><li>Django</li><li>PHP</li><li>JavaScript</li><li>TypeScript</li><li>HTML &amp; CSS</li></ul>
           </div>
-          <a class="btn btn-primary" href="contact.html">Start a conversation</a>
-        </div>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <div class="container footer-row">
-        <p>© <span id="year"></span> Pareshkumar Sharma</p>
-        <div class="footer-links">
-          <a href="https://github.com/paresh-developer" target="_blank" rel="noreferrer">GitHub</a>
-          <a href="https://www.linkedin.com/in/pareshkumar-sharma" target="_blank" rel="noreferrer">LinkedIn</a>
+          <div>
+            <h3>Data</h3>
+            <ul class="chips"><li>Microsoft SQL Server</li><li>Oracle PL/SQL</li><li>PostgreSQL</li><li>MySQL</li><li>MongoDB</li><li>DynamoDB</li><li>Hadoop</li><li>Spark</li><li>Hive</li><li>Pig</li></ul>
+          </div>
+          <div>
+            <h3>Cloud &amp; DevOps</h3>
+            <ul class="chips"><li>Google Cloud</li><li>AWS</li><li>Azure</li><li>Terraform</li><li>Docker</li><li>Linux shell</li><li>CI/CD</li><li>Git</li><li>Cloudflare Tunnel</li></ul>
+          </div>
+          <div>
+            <h3>Desktop &amp; mobile</h3>
+            <ul class="chips"><li>Java</li><li>Kotlin</li><li>Android</li><li>VB</li><li>C / C++</li><li>R</li></ul>
+          </div>
+          <div>
+            <h3>Support &amp; operations</h3>
+            <ul class="chips"><li>Production support</li><li>Incident triage</li><li>Root-cause analysis</li><li>Performance tuning</li><li>SAP S/4HANA integration</li></ul>
+          </div>
+          <div>
+            <h3>AI &amp; creative</h3>
+            <ul class="chips"><li>Claude Code</li><li>GitHub Copilot</li><li>Babylon.js</li><li>Unity</li><li>Blender</li><li>GIMP</li></ul>
+          </div>
         </div>
       </div>
-    </footer>
+    </section>
 
-    <script src="script.js"></script>
-  </body>
+    <!-- EDUCATION & AWARDS -->
+    <section class="section" id="education">
+      <div class="wrap two-col">
+        <div>
+          <p class="kicker">Education</p>
+          <h2>Learning</h2>
+          <ul class="edu">
+            <li>
+              <h3>Master of Computer Applications (MCA)</h3>
+              <p>GTU · Marwadi University, Rajkot · 2018 – 2020</p>
+              <p class="muted">SPI 10/10 · CPI 8.9/10</p>
+            </li>
+            <li>
+              <h3>Bachelor of Computer Applications (BCA)</h3>
+              <p>MK Bhavnagar University · 2014 – 2017</p>
+              <p class="muted">First class</p>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <p class="kicker">Awards &amp; certifications</p>
+          <h2>Recognition</h2>
+          <ul class="awards">
+            <li><span>2025</span> Linux Fundamentals Training, Edureka: A grade</li>
+            <li><span>2019</span> 1st rank, Android App Development Competition, Mobile Application Development Club</li>
+            <li><span>2019</span> MU SIG3 Certificate</li>
+            <li><span>2018</span> Game Development Seminar</li>
+            <li><span>2017</span> 1st rank, Web Development, Spark Competition, Bhavnagar</li>
+            <li><span>2017</span> 1st rank, C/C++ Programming, Spark Competition, Bhavnagar</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="wrap">
+        <p class="kicker">Contact</p>
+        <h2>Let's build something meaningful</h2>
+        <p class="lede">Open to technical lead and senior engineering roles, and to collaborations that join technology with Indian culture.</p>
+        <div class="actions">
+          <a class="btn" href="mailto:pareshkumar.sharma@outlook.com">pareshkumar.sharma@outlook.com</a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/pareshkumar-sharma" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn btn-ghost" href="https://github.com/paresh-developer" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© <span id="year">2026</span> Pareshkumar Sharma · Bhavnagar, Gujarat, India</p>
+      <p><a href="#top">Back to top ↑</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
 </html>
