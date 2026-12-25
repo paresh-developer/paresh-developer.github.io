@@ -27,6 +27,7 @@
         <a href="#about">About</a>
         <a href="#experience">Experience</a>
         <a href="#projects">Projects</a>
+        <a href="#security">Security</a>
         <a href="#videos">Videos</a>
         <a href="#skills">Skills</a>
         <a href="#education">Education</a>
@@ -293,6 +294,43 @@
       </div>
     </section>
 
+    <!-- SECURITY -->
+    <section class="section alt" id="security">
+      <div class="wrap">
+        <p class="kicker">Security</p>
+        <h2>Application security work</h2>
+        <p class="muted">Each piece runs and can be checked: scans, fixes and automated attack tests, not slides.</p>
+        <div class="cards">
+          <article class="card">
+            <p class="tag">PujaSetu · production app</p>
+            <h3>Security review &amp; CI pipeline</h3>
+            <p>gitleaks over the full git history, NuGet vulnerability and licence audit with a CycloneDX SBOM, .NET security analyzers as build errors, Semgrep (SAST) and an OWASP ZAP scan (DAST). Fixed the findings (CSP, HSTS, anti-forgery, cookie flags) and mapped every control to the OWASP Top 10 (2025).</p>
+            <p class="stack">GitHub Actions · gitleaks · Semgrep · OWASP ZAP · CycloneDX</p>
+          </article>
+          <article class="card">
+            <p class="tag">Open source lab</p>
+            <h3>OWASP Top 10 (2025): vulnerable vs fixed</h3>
+            <p>All 10 risks in one ASP.NET Core app, each with a vulnerable and a fixed endpoint and an automated attack test (38 tests). ZAP finds SQL injection and XSS only on the vulnerable side; the lab's own audit caught CVE-2025-6965 in a transitive dependency.</p>
+            <p class="stack">ASP.NET Core 10 · xUnit · OWASP ZAP · Semgrep</p>
+            <a class="card-link" href="https://github.com/paresh-developer/owasp-top10-lab" target="_blank" rel="noopener">GitHub →</a>
+          </article>
+          <article class="card">
+            <p class="tag">Open source tool</p>
+            <h3>Linux hardening audit</h3>
+            <p>Read-only audit and idempotent fixes for 10 hardening gaps found on a fresh Debian 13 install (PAM lockout, firewall, kernel settings, audit log), a live ptrace memory-read proof of concept, and real-login PAM tests in a container.</p>
+            <p class="stack">Bash · Debian 13 · PAM · nftables · auditd</p>
+            <a class="card-link" href="https://github.com/paresh-developer/linux-hardening-audit" target="_blank" rel="noopener">GitHub →</a>
+          </article>
+          <article class="card">
+            <p class="tag">Supply chain · Terraform</p>
+            <h3>Signed images, verified on deploy</h3>
+            <p>Cloud Build signs each container image by digest with a Cloud KMS key (cosign). The server checks the signature and runs only that exact digest, so unsigned, other-key or re-tagged images are refused.</p>
+            <p class="stack">cosign · Cloud KMS · Cloud Build · Docker Compose</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <!-- VIDEOS -->
     <section class="section" id="videos">
       <div class="wrap">
@@ -349,6 +387,10 @@
           <div>
             <h3>Cloud &amp; DevOps</h3>
             <ul class="chips"><li>Google Cloud</li><li>AWS</li><li>Azure</li><li>Terraform</li><li>Docker</li><li>Linux shell</li><li>CI/CD</li><li>Git</li><li>Cloudflare Tunnel</li></ul>
+          </div>
+          <div>
+            <h3>Security</h3>
+            <ul class="chips"><li>OWASP Top 10</li><li>Secure coding</li><li>SAST (Semgrep)</li><li>DAST (OWASP ZAP)</li><li>Dependency &amp; licence audits</li><li>SBOM</li><li>Secrets scanning</li><li>Image signing (cosign)</li><li>Linux hardening</li></ul>
           </div>
           <div>
             <h3>Desktop &amp; mobile</h3>
