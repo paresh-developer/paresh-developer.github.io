@@ -154,6 +154,15 @@ ul { margin: 0; padding: 0; }
 .mini-stats dd { margin: 0; font-size: .82rem; color: var(--ink-soft); line-height: 1.35; }
 #ncrc { scroll-margin-top: 5rem; }
 .on-request { font-size: .9rem; margin-top: .9rem; }
+/* Screenshot strips for the small projects: scroll sideways on narrow screens */
+.shots { display: flex; gap: .9rem; overflow-x: auto; scroll-snap-type: x mandatory; padding: .3rem 0 .8rem; margin-top: 1rem; }
+.shot { margin: 0; flex: 0 0 auto; scroll-snap-align: start; }
+.shot a { display: block; border-radius: 10px; overflow: hidden; border: 1px solid var(--line); }
+.shot img { display: block; width: 100%; height: auto; }
+.shot.phone { width: 170px; }
+.shot.wide { width: 360px; }
+.shot figcaption { font-size: .78rem; color: var(--ink-soft); margin-top: .4rem; line-height: 1.35; }
+#pujasetu, #believer { scroll-margin-top: 5rem; }
 .links { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: .4rem; }
 
 .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 1.2rem; margin-top: 2.2rem; }
