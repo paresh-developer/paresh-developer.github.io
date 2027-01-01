@@ -198,6 +198,29 @@
           </div>
         </article>
 
+        <article class="feature" id="interview-coach">
+          <div class="feature-body">
+            <p class="tag">Open source · .NET 10 · Azure · Applied AI</p>
+            <h3>Résumé-grounded interview coach</h3>
+            <p>
+              Practise interview answers about your own résumé: upload it, pick a suggested question, then type
+              or speak an answer. The coach reviews the STAR structure and checks every claim against the résumé,
+              so invented numbers, employers or technologies are flagged before an interviewer hears them.
+            </p>
+            <ul class="points">
+              <li>Two-layer claim check: rules that cannot hallucinate, plus Azure OpenAI (gpt-4.1-mini), whose quoted résumé evidence is verified before it counts.</li>
+              <li>Spoken answers through Azure AI Speech; audio is transcribed and discarded, and data deletes itself after 7 days.</li>
+              <li>Terraform builds Container Apps, Blob Storage, Key Vault, Azure OpenAI, Speech and Application Insights, with a managed identity and storage and OpenAI keys switched off.</li>
+              <li>Tested live on Azure: a 500 error's traceId led, in one Application Insights query, to a header bug the unit tests missed; fixed with new tests and redeployed.</li>
+              <li>42 xUnit tests, GitHub Actions CI, rate limits on paid AI calls, and problem-details errors.</li>
+            </ul>
+            <p class="stack">C# · ASP.NET Core 10 · Azure Container Apps · Key Vault · Azure OpenAI · Azure AI Speech · Terraform</p>
+            <div class="links">
+              <a class="btn btn-small" href="https://github.com/paresh-developer/resume-grounded-interview-coach" target="_blank" rel="noopener">Source on GitHub</a>
+            </div>
+          </div>
+        </article>
+
         <div class="cards">
           <article class="card">
             <p class="tag">Small project · web</p>
@@ -372,7 +395,7 @@
           </div>
           <div>
             <h3>Cloud &amp; DevOps</h3>
-            <ul class="chips"><li>Google Cloud</li><li>AWS</li><li>Azure</li><li>Terraform</li><li>Docker</li><li>Linux shell</li><li>CI/CD</li><li>GitHub Actions</li><li>Git</li><li>Cloudflare Tunnel</li></ul>
+            <ul class="chips"><li>Google Cloud</li><li>AWS</li><li>Azure</li><li>Azure Container Apps</li><li>Azure Key Vault</li><li>Terraform</li><li>Docker</li><li>Linux shell</li><li>CI/CD</li><li>GitHub Actions</li><li>Git</li><li>Cloudflare Tunnel</li></ul>
           </div>
           <div>
             <h3>Security</h3>
@@ -387,8 +410,8 @@
             <ul class="chips"><li>Production support</li><li>Incident triage</li><li>Root-cause analysis</li><li>Performance tuning</li><li>SAP S/4HANA integration</li></ul>
           </div>
           <div>
-            <h3>AI-assisted development &amp; creative</h3>
-            <ul class="chips"><li>Claude Code (AI coding agent)</li><li>Claude</li><li>GitHub Copilot</li><li>Babylon.js</li><li>Unity</li><li>Blender</li><li>GIMP</li></ul>
+            <h3>AI &amp; creative</h3>
+            <ul class="chips"><li>Azure OpenAI</li><li>Azure AI Speech</li><li>Claude Code (AI coding agent)</li><li>Claude</li><li>GitHub Copilot</li><li>Babylon.js</li><li>Unity</li><li>Blender</li><li>GIMP</li></ul>
           </div>
         </div>
       </div>
